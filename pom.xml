@@ -220,6 +220,13 @@
       <groupId>org.folio</groupId>
       <artifactId>folio-security</artifactId>
       <version>${applications-poc-tools.version}</version>
+      <exclusions>
+        <exclusion>
+          <groupId>org.eclipse.parsson</groupId>
+          <artifactId>parsson</artifactId>
+        </exclusion>
+      </exclusions>
+
     </dependency>
 
     <dependency>
